@@ -1,0 +1,15 @@
+replicaCount: 1
+image:
+  repository: react-nginx-app
+  tag: latest
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 80
+
+ingress:
+  enable: false
+  className: nginx
+  host: react.local
+  path: /
